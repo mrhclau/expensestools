@@ -1,0 +1,18 @@
+{
+  "name": "港幣記賬",
+  "short_name": "記賬",
+  "description": "以港幣（HK$）記錄支出的離線記賬 PWA",
+  "theme_color": "#0f766e",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": ".",
+  "start_url": ".",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500"
+    }
+  ]
+}
